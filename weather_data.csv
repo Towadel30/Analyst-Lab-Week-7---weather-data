@@ -1,0 +1,11 @@
+City,Temperature (°C),Humidity (%),Weather Condition,Wind Speed (m/s),Date & Time
+Kano,32.95,37,scattered clouds,2.04,2026-07-14 19:46:47
+Jos,20.82,85,clear sky,1.17,2026-07-14 19:46:49
+Calabar,23.76,95,overcast clouds,2.18,2026-07-14 19:46:51
+Lagos,24.29,93,overcast clouds,2.79,2026-07-14 19:46:54
+Abuja,23.74,90,few clouds,1.17,2026-07-14 19:46:56
+Ibadan,23.06,96,overcast clouds,2.26,2026-07-14 19:46:58
+Enugu,23.29,96,overcast clouds,2.07,2026-07-14 19:47:04
+Benin City,23.4,97,overcast clouds,1.44,2026-07-14 19:47:07
+Port Harcourt,24.52,87,overcast clouds,3.51,2026-07-14 19:47:09
+Maiduguri,29.56,57,broken clouds,6.3,2026-07-14 19:47:12
